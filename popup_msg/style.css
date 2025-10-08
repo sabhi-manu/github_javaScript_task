@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100%;
+    width: 100%;
+    background-color: #caaf79;
+}
+
+.popup_container{
+    width: 500px;
+    height: 300px;
+    background-color: white;
+    box-shadow:4px 6px 13px 6px rgb(95, 91, 91);
+
+    position: fixed;
+    /* inset: 0; */
+    /* margin: auto; */
+    border-radius: 20px;
+    padding: 20px;
+    /* display: none; */
+    top: 10px;
+    left: 10px;
+    transform: scale(0);
+    transition: all 0.3s ease-in-out;
+}
+
+.js_pop_btn{
+    /* display: block; */
+    transform: scale(1);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+.close_icon{
+        font-size: 38px;
+    position: absolute;
+    right: 24px;
+    top: 10px;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    border-radius: 50%;
+   
+
+}
+.close_icon:hover{
+    background-color: rgb(221, 219, 219);
+}
+
+/* .popup_container p:nth-child(2){
+    font-size: 30px;
+} */
+.popup_container p:nth-child(3){
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.popup_container h2 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.overlay{
+    background-color: rgba(114, 114, 88, 0.616);
+    inset: 0;
+    position: fixed;
+    display: none;
+}
+
+.popup_open .overlay{
+    display: block;
+}
+
+.popup_container h2 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.input_group {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.email_input {
+    width: 70%;
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.send_btn {
+    padding: 10px 20px;
+    border: none;
+    background-color: #2a9d8f;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.send_btn:hover {
+    background-color: #21867a;
+}
+
+.note {
+    display: block;
+    margin-top: 10px;
+    font-size: 13px;
+    color: #777;
+}
+
+.pop_btn{
+ cursor: pointer;  
+ border-radius: 10px; 
+   padding: 10px 20px;
+    border: none;
+    background-color: #8db6b1;
+    color: rgb(8, 8, 8);
+    font-size: 20px;
+    margin: 5px 0px 0px 5px;
+}
